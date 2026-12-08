@@ -1,0 +1,6 @@
+{
+  "name": "Eastern Crew",
+  "description": "Manpower Portal PT. Eastern Integrated untuk mobilisasi kru event, validasi keaktifan di aplikasi, absensi GPS, kalender mandiri, dan laporan honor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
